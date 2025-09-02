@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math doc</title>
+    <style>
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            background: linear-gradient(to right, blue, lightgreen);
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1{
+            color: black;
+        }
+        button{
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            background-color: crimson;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        input{
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid gray;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<h1 id="title">Enter a math question and i will say the answer!</h1>
+<p id="prompt">do it!</p>
+<input type="text" id="inputBox1" placeholder="1st one">
+<input type="text" id="inputBox2" placeholder="2nd number">
+<button id="b1" onclick="Add()">Add</button>
+<button id="b2" onclick="Mutilply()">Mutilply</button>
+<button id="b3" onclick="subtract()">Subtract</button>
+<button id="b4" onclick="divide()">Divide</button>
+<p id="result"></p>
+
+<script>
+    function Add() {
+        let a = parseFloat(document.getElementById("inputBox1").value);
+        let b = parseFloat(document.getElementById("inputBox2").value);
+        document.getElementById("result").innerText = "Result: " + (a + b)
+    }
+    function Mutilply() {
+        let a = parseFloat(document.getElementById("inputBox1").value);
+        let b = parseFloat(document.getElementById("inputBox2").value);
+        document.getElementById("result").innerText = "Result: " + (a * b)
+    }
+    function subtract() {
+        let a = parseFloat(document.getElementById("inputBox1").value);
+        let b = parseFloat(document.getElementById("inputBox2").value);
+        document.getElementById("result").innerText = "Result: " + (a - b)
+    }
+    function divide() {
+        let a = parseFloat(document.getElementById("inputBox1").value);
+        let b = parseFloat(document.getElementById("inputBox2").value);
+        document.getElementById("result").innerText = "Result: " + (a / b)
+    }
+</script>
+
+</body>
+</html>
